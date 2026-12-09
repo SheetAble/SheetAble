@@ -214,7 +214,9 @@ func (c *Composer) List(db *gorm.DB, pagination Pagination) (*Pagination, error)
 
 	// For pagination
 	var composers []*Composer
-	db.Scopes(paginate(composers, &pagination, db)).Find(&composers)
+	if err := pagination.find(db, &composers); err != nil {
+		return nil, err
+	}
 	pagination.Rows = composers
 
 	return &pagination, nil
