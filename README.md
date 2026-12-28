@@ -13,7 +13,7 @@
   <p align="center">
     Self-hosted music sheet organizing software
     <br />
-    <a href="https://sheetable.net" target="_blank"><strong>Explore the docs »</strong></a>
+    <a href="https://old.sheetable.net" target="_blank"><strong>Explore the docs »</strong></a>
     <br />
     <br />
     <a href="https://discord.com/invite/QnFbxyPbRj" target="_blank">Discord Server</a>
@@ -68,11 +68,11 @@ The backend is written in [Golang](https://golang.org/) and the frontend with [R
 
 ### Production Version
 
-To install the **production** version of SheetAble please refer to this [Docs page](https://sheetable.net/docs/Installation/installation).
+To install the **production** version of SheetAble please refer to this [Docs page](https://old.sheetable.net/docs/Installation/installation).
 
 ### Development Version
 
-To develop on SheetAble we also made a [Documentation guide](https://sheetable.net/docs/development).
+To develop on SheetAble we also made a [Documentation guide](https://old.sheetable.net/docs/development).
 
 <!-- ROADMAP -->
 
