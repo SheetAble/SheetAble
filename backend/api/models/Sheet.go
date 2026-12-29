@@ -115,14 +115,12 @@ func (s *Sheet) FindSheetBySafeName(db *gorm.DB, sheetName string) (*Sheet, erro
 }
 
 func (s *Sheet) List(db *gorm.DB, pagination Pagination, composer string) (*Pagination, error) {
-
-	// For pagination
-
-	var sheets []*Sheet
 	if composer != "" {
-		db.Scopes(ComposerEqual(composer), paginate(sheets, &pagination, db)).Find(&sheets)
-	} else {
-		db.Scopes(paginate(sheets, &pagination, db)).Find(&sheets)
+		db = db.Scopes(ComposerEqual(composer))
+	}
+	var sheets []*Sheet
+	if err := pagination.find(db, &sheets); err != nil {
+		return nil, err
 	}
 
 	pagination.Rows = sheets
